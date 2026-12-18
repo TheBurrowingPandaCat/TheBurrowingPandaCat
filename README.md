@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @TheBurrowingPandaCat
-- 👀 I’m interested in video games, servers, and websites.
-- 🌱 I’m currently learning Rust and Go.
+- 👀 I’m interested in video games, graphics, servers, and websites.
+- 🌱 I’m currently learning Bevy, and WGPU.
 - 💞️ I’m looking to collaborate on simulations.
 - 📫 How to reach me theburrowingpandacat@badmaonu.mailer.me
 
